@@ -9,7 +9,7 @@
 
 <!-- ░░░ ANIMATED TYPING HEADER ░░░ -->
 <a href="https://github.com/Atharv5873">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=900&color=00FF41&center=true&vCenter=true&width=1000&height=80&lines=%3E+ACCESS+GRANTED_;%3E+ATHARV+SHARMA;%3E+Backend+%C2%B7+Cloud+%C2%B7+AI+Engineer;%3E+Wake+up...+the+pipeline+needs+you." alt="typing banner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=900&color=00FF41&center=true&vCenter=true&width=1000&height=80&lines=%3E+ACCESS+GRANTED_;%3E+ATHARV+SHARMA+%2F%2F+devarv;%3E+AI+DevOps+%2F+Backend+Engineer;%3E+Wake+up...+the+pipeline+needs+you." alt="typing banner"/>
 </a>
 
 <br/>
@@ -20,7 +20,7 @@
 <br/><br/>
 
 <!-- ░░░ STATUS + STAT BADGES ░░░ -->
-<img src="https://img.shields.io/badge/STATUS-OPEN__TO__WORK-00FF41?style=for-the-badge&labelColor=000000&logo=statuspage&logoColor=00FF41"/>
+<img src="https://img.shields.io/badge/STATUS-BUILDING_AT_BHARAT_BOOKING-00FF41?style=for-the-badge&labelColor=000000&logo=statuspage&logoColor=00FF41"/>
 <img src="https://komarev.com/ghpvc/?username=Atharv5873&label=VISITORS&color=00ff41&style=for-the-badge"/>
 <a href="https://github.com/Atharv5873?tab=followers">
   <img src="https://img.shields.io/github/followers/Atharv5873?label=FOLLOWERS&style=for-the-badge&color=00ff41&labelColor=000000&logo=github&logoColor=00FF41"/>
@@ -29,16 +29,19 @@
 <br/><br/>
 
 <!-- ░░░ SOCIAL / CONTACT BADGES ░░░ -->
-<!-- TODO(Atharv): replace YOUR-LINKEDIN and YOUR-PORTFOLIO below -->
-<a href="https://www.linkedin.com/in/atharv-sharma-a3b6a0251/">
+<a href="https://www.linkedin.com/in/atharv-sharma-devarv/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-00FF41?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=000000"/>
 </a>
 <a href="mailto:atharv5873@gmail.com">
   <img src="https://img.shields.io/badge/Email-Ping_Me-00FF41?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=000000"/>
 </a>
-<a href="https://atharv-sharma-xi.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Enter-00FF41?style=for-the-badge&logo=vercel&logoColor=00FF41&labelColor=000000"/>
+<a href="https://devarv.dev/">
+  <img src="https://img.shields.io/badge/devarv.dev-Enter-00FF41?style=for-the-badge&logo=vercel&logoColor=00FF41&labelColor=000000"/>
 </a>
+
+<br/><br/>
+
+**devarv** is the alias of Atharv Sharma. Portfolio: **[devarv.dev](https://devarv.dev/)**, a working retro desktop in the browser.
 
 </div>
 
@@ -53,28 +56,35 @@ $ cat /etc/current_status.conf
 
 [identity]
 name        = Atharv Sharma
+alias       = devarv                 # devarv.dev
+role        = AI DevOps / Backend Engineer
 location    = Manali, Himachal Pradesh, India
-status      = open_to_work=true      # Backend · Cloud · AI Engineering
+status      = employed, open_to_conversations=true
 uptime      = caffeine-powered, 24/7
 
 [active_deployments]
-project_1   = Agentic CI/CD Remediation System
-  company   = Mirakalous Technologies Inc.
-  stack     = LangGraph + Azure OpenAI GPT-4.1 + pgvector + Chroma
-  detail    = Multi-agent pipeline: classifies 21 GitHub Actions failure
-              types, runs root-cause analysis, auto-generates fix PRs
-              in ~30s. Tool calling, memory mgmt, LangSmith evals.
+company     = Bharat Booking         # SDE, Full Stack & Cloud · Nov 2026 – now
 
-project_2   = Banking-as-a-Service Platform
-  company   = RBP Finivis Pvt. Ltd.
-  stack     = NestJS + PostgreSQL + GCS + AWS + GitHub Actions
-  detail    = Greenfield BaaS: 22-table schema, RS256 JWT, TOTP 2FA,
-              RBAC, KYC onboarding, 300+ Jest tests, CI/CD pipelines.
+project_1   = BBHCabs (bbhcabs.com)
+  stack     = NestJS + Prisma + PostgreSQL + React PWA + Google Cloud
+  detail    = Cab-vendor platform: vendor app in Hindi and English,
+              office console, bidding and guest tracking.
+              Built in 1 month. 39 vendors live in month one.
+
+project_2   = Floor Presence Tracker
+  stack     = Chrome extension (MV3) + NestJS + AWS Lightsail
+  detail    = Shows 2 floor managers which of 83 sales agents are
+              online and which customers are waiting.
+
+project_3   = Itinerary Builder      # in progress
+  stack     = NestJS + Prisma + PostgreSQL + React
+  detail    = Quote tool for a team writing ~250 custom itineraries
+              a day by hand. Target: 30 min down to under 5 per quote.
 
 [learning_queue]
-next[0]     = Kubernetes (production-grade)
-next[1]     = AWS Step Functions + DynamoDB patterns
-next[2]     = LLM fine-tuning + RLHF basics
+next[0]     = AWS + Terraform, properly
+next[1]     = System design
+next[2]     = Kubernetes (from zero)
 
 [exit_code] = 0   # still shipping...
 ```
@@ -87,22 +97,44 @@ next[2]     = LLM fine-tuning + RLHF basics
 <tr>
 <td width="50%" valign="top">
 
-### Agentic CI/CD Remediation
-> `[ STATUS: LIVE ]`
+### Agentic CI/CD Copilot
+> `[ STATUS: DEMO ON REQUEST ]`
 
-Multi-agent system that **reads broken pipelines and fixes them**. Classifies 21 GitHub Actions failure types, performs root-cause analysis, and ships a fix PR in **~30 seconds**.
+Multi-agent system that **reads a failing pipeline and opens the fix PR**. Classifies 21 GitHub Actions failure types across 8 ecosystems and gets from red build to validated fix in **about 2 minutes**. 1,861 tests. Built solo at Mirakalous Technologies.
 
-`LangGraph` · `Azure OpenAI` · `pgvector` · `Chroma` · `LangSmith`
+`LangGraph` · `Azure OpenAI GPT-4.1` · `pgvector` · `FastAPI`
 
 </td>
 <td width="50%" valign="top">
 
-### Banking-as-a-Service Platform
-> `[ STATUS: LIVE ]`
+### BBHCabs
+> `[ STATUS: LIVE ]` · [bbhcabs.com](https://bbhcabs.com/)
 
-Greenfield BaaS built from zero — **22-table schema**, RS256 JWT auth, TOTP 2FA, RBAC, KYC onboarding, and **300+ Jest tests** behind a full CI/CD pipeline.
+Cab-vendor platform for Bharat Booking: rates and bidding in minutes instead of phone calls. **39 vendors live in month one**, state pilot running.
 
-`NestJS` · `PostgreSQL` · `GCS` · `AWS` · `GitHub Actions`
+`NestJS` · `Prisma` · `PostgreSQL` · `React PWA` · `Google Cloud`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Reachable
+> `[ STATUS: TOP 50 · GRAPH HACKS 2026 ]` · [repo](https://github.com/Atharv5873/reachable)
+
+Security-triage agent that ranks findings by **attack path, not CVSS**. Cut 6,862 findings to the 14 that matter, with 100% attack-path recall@10.
+
+`LangGraph` · `FalkorDB` · `Cypher` · `MCP` · `FastAPI`
+
+</td>
+<td width="50%" valign="top">
+
+### ATHARV.OS
+> `[ STATUS: LIVE ]` · [devarv.dev](https://devarv.dev/)
+
+My portfolio, built as a retro Windows desktop: draggable windows, terminal, Solitaire, a chat that answers as me. **No build step**: React and Babel from a CDN.
+
+`React 18` · `In-browser Babel` · `Vercel` · `Gemini`
 
 </td>
 </tr>
@@ -125,9 +157,9 @@ Greenfield BaaS built from zero — **22-table schema**, RS256 JWT auth, TOTP 2F
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=00FF41)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=00FF41)
 ![OpenAI](https://img.shields.io/badge/Azure_OpenAI-000000?style=for-the-badge&logo=openai&logoColor=00FF41)
-![Chroma](https://img.shields.io/badge/Chroma-000000?style=for-the-badge&logo=chromatic&logoColor=00FF41)
+![MCP](https://img.shields.io/badge/MCP_tools-000000?style=for-the-badge&logo=anthropic&logoColor=00FF41)
 ![pgvector](https://img.shields.io/badge/pgvector-000000?style=for-the-badge&logo=postgresql&logoColor=00FF41)
-![LangSmith](https://img.shields.io/badge/LangSmith-000000?style=for-the-badge&logo=langchain&logoColor=00FF41)
+![FalkorDB](https://img.shields.io/badge/FalkorDB_graph-000000?style=for-the-badge&logo=neo4j&logoColor=00FF41)
 
 **🔧 BACKEND**
 
@@ -136,7 +168,8 @@ Greenfield BaaS built from zero — **22-table schema**, RS256 JWT auth, TOTP 2F
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
 ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=00FF41)
 ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=00FF41)
-![REST](https://img.shields.io/badge/REST_APIs-000000?style=for-the-badge&logo=fastapi&logoColor=00FF41)
+![Prisma](https://img.shields.io/badge/Prisma-000000?style=for-the-badge&logo=prisma&logoColor=00FF41)
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=00FF41)
 
 **☁️ CLOUD &amp; INFRA**
 
@@ -145,14 +178,13 @@ Greenfield BaaS built from zero — **22-table schema**, RS256 JWT auth, TOTP 2F
 ![Azure](https://img.shields.io/badge/Azure-000000?style=for-the-badge&logo=microsoftazure&logoColor=00FF41)
 ![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00FF41)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=00FF41)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=00FF41)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-000000?style=for-the-badge&logo=cloudflare&logoColor=00FF41)
 
 **🗄️ DATABASES**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=00FF41)
 ![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=00FF41)
-![Redis](https://img.shields.io/badge/Redis-000000?style=for-the-badge&logo=redis&logoColor=00FF41)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-000000?style=for-the-badge&logo=amazondynamodb&logoColor=00FF41)
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=00FF41)
 
 **🔒 SECURITY**
 
@@ -194,15 +226,19 @@ Greenfield BaaS built from zero — **22-table schema**, RS256 JWT auth, TOTP 2F
 
 ```
 ╔══════════════════════════════════════════════════════════════════════╗
-║  🥇  HackathonX National Semi-Finals — 1st Place                      ║
-║      SQLi · XSS · IDOR · Auth-bypass across 17 govt websites          ║
+║  [1st]  HackathonX National Semi-Finals, 2025                        ║
+║         SQLi, XSS, IDOR and auth bypass across 17 govt websites      ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║  🥈  HACKAP 2024 — 2nd Place                                          ║
-║      IoT diesel theft monitor · ESP32 · GPS/GSM · <10s alerts         ║
+║  [2nd]  HACKAP 2024                                                  ║
+║         IoT diesel theft monitor: ESP32, GPS/GSM, alerts under 10 s  ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║  ☁️   Oracle Cloud Infrastructure AI Foundations — Certified 2025     ║
+║  [T50]  Graph Hacks 2026, Top 50                                     ║
+║         Reachable: security triage by attack path                    ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║  🎓  VIT-AP · B.Tech Computer Science · GPA 8.48 · Oct 2026           ║
+║  [CERT] OCI 2025 Generative AI Professional (Oracle Cloud)           ║
+╠══════════════════════════════════════════════════════════════════════╣
+║  [EDU]  VIT-AP, B.Tech Computer Science & Business Systems           ║
+║         GPA 8.5 / 10, graduated 2026                                 ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
 
@@ -218,6 +254,6 @@ Greenfield BaaS built from zero — **22-table schema**, RS256 JWT auth, TOTP 2F
 
 <img src="https://raw.githubusercontent.com/Atharv5873/Atharv5873/main/assets/matrix-rain.gif" width="100%" alt="matrix rain footer"/>
 
-<sub>`// follow the white rabbit →` <a href="https://github.com/Atharv5873">@Atharv5873</a></sub>
+<sub>`// follow the white rabbit →` <a href="https://devarv.dev/">devarv.dev</a></sub>
 
 </div>
