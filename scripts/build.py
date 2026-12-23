@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draws the profile README's pictures as SVG files in assets/.
+"""Draws the profile README's pictures (one long window and a taskbar) as SVG files in assets/.
 
     python scripts/build.py            # redraw from scripts/profile.json + data/github.json
     python scripts/build.py --fetch    # refresh data/github.json first, then redraw
@@ -69,7 +69,7 @@ def mark(x, y, s, dark=False):
             f'<path d="M52 54 L69.5 54 L85 83 L56 83 Z" fill="{right}" stroke="{right}" {j}/></g>')
 
 
-def window(title, w, h, body, uid):
+def window(title, w, h, body, uid, defs=""):
     """An XP-era window: glossy blue title bar, three controls, warm face."""
     bx = w - 30
     ctrl = ""
@@ -87,7 +87,7 @@ def window(title, w, h, body, uid):
 <linearGradient id="b{uid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F8FF5"/><stop offset="1" stop-color="#1B52C4"/></linearGradient>
 <linearGradient id="c{uid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8785F"/><stop offset="1" stop-color="#B5321A"/></linearGradient>
 <clipPath id="k{uid}"><rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="8"/></clipPath>
-</defs>
+{defs}</defs>
 <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="8" fill="{FRAME}"/>
 <g clip-path="url(#k{uid})">
 <rect x="1" y="1" width="{w - 2}" height="34" fill="url(#t{uid})"/>
@@ -119,7 +119,7 @@ def tone_of(status):
 
 # ---------------------------------------------------------------- hero
 def hero():
-    h = 318
+    """Each section returns (svg, top, bottom): what it draws and the y range it uses."""
     b = pane(17, 47, W - 34, 150)
     b += mark(32, 64, 108)
     b += text(160, 100, P["name"], 34, GRANITE, 700)
@@ -140,13 +140,13 @@ def hero():
         b += text(x + 16, 256, k, 12.5, DIM)
         b += text(x + 16, 271, src, 11.5, SELECT, 600)
     b += text(17, 301, P["tagline"], 14.5, INK)
-    return window(f'{P["alias"]} · About Me', W, h, b, "h")
+    return b, 47, 308
 
 
 # ---------------------------------------------------------------- now building
 def now():
-    n = P["now"]; y = 58; b = ""
-    b += text(20, y + 8, n["sub"], 14, DIM); y += 24
+    n = P["now"]; y = 47; b = ""
+    b += text(18, y + 13, n["sub"], 14, DIM); y += 26
     rows = ""
     for name, status, detail, stack in n["rows"]:
         d = wrap(detail, 14.5, W - 80)
@@ -158,21 +158,27 @@ def now():
         t, th = lines(34, y + 50, d, 14.5, 21); rows += t
         rows += text(34, y + 50 + th + 2, stack, 12.5, SELECT, 400, MONO)
         y += rh + 8
-    return window(n["title"], W, y + 8, b + rows, "n")
+    return b + rows, 47, y - 8
 
 
 # ---------------------------------------------------------------- project cards
-def project(p, i):
-    w, h = 412, 236
-    b = pane(13, 45, w - 26, h - 58)
-    pl, _ = pill(24, 56, p["status"], tone_of(p["status"])); b += pl
-    t, th = lines(24, 100, wrap(p["tag"], 14.5, w - 60), 14.5, 20); b += t
-    y = 100 + th + 22
-    b += text(24, y, p["metric"], 26, GRANITE, 700)
-    b += text(24, y + 21, p["metric_sub"], 12.5, DIM)
-    b += f'<line x1="24" y1="{h - 43}" x2="{w - 24}" y2="{h - 43}" stroke="{EDGE_SOFT}"/>'
-    b += text(24, h - 24, p["stack"], 11.5, SELECT, 400, MONO)
-    return window(p["name"], w, h, b, f"p{i}")
+def projects():
+    cw, ch, gap = (W - 34 - 10) // 2, 180, 10
+    b = ""; y = 47
+    for i, p in enumerate(P["projects"]):
+        x = 17 + (i % 2) * (cw + gap)
+        if i and i % 2 == 0: y += ch + gap
+        b += pane(x, y, cw, ch)
+        b += text(x + 14, y + 28, p["name"], 17, GRANITE, 700)
+        pw = int(len(p["status"]) * 7.2 + 18)
+        pl, _ = pill(x + cw - 14 - pw, y + 13, p["status"], tone_of(p["status"])); b += pl
+        t, th = lines(x + 14, y + 56, wrap(p["tag"], 14.5, cw - 48), 14.5, 20); b += t
+        my = y + 56 + th + 18
+        b += text(x + 14, my, p["metric"], 26, GRANITE, 700)
+        b += text(x + 14, my + 21, p["metric_sub"], 12.5, DIM)
+        b += f'<line x1="{x + 14}" y1="{y + ch - 34}" x2="{x + cw - 14}" y2="{y + ch - 34}" stroke="{EDGE_SOFT}"/>'
+        b += text(x + 14, y + ch - 14, p["stack"], 11.5, SELECT, 400, MONO)
+    return b, 47, y + ch
 
 
 # ---------------------------------------------------------------- github
@@ -217,7 +223,7 @@ def github():
         b += text(x + fw / 2, y + 30, k, 12, DIM, anchor="middle")
     upd = (g.get("checkedAt") or "")[:10]
     b += text(W - 20, y + 60, f"Updated {upd} · refreshed nightly", 11.5, DIM, anchor="end")
-    return window("GitHub.exe · Atharv5873", W, y + 74, b, "g")
+    return b, 47, y + 66
 
 
 # ---------------------------------------------------------------- stack and awards
@@ -231,7 +237,7 @@ def stack():
         rows += text(28, y + 22, label, 14, GRANITE, 700)
         t, _ = lines(188, y + 22, ls, 14, 20); rows += t
         y += rh
-    return window("Skills.exe · what I work with", W, y + 14, b + rows, "s")
+    return b + rows, 47, y
 
 
 def awards():
@@ -243,7 +249,35 @@ def awards():
         rows += text(96, y + 22, title, 15, GRANITE, 700)
         rows += text(96, y + 40, sub, 13, DIM)
         y += 50
-    return window("Awards · certificates · education", W, y + 14, rows, "a")
+    return rows, 47, y
+
+
+def heading(y, title):
+    """A section heading inside the window: bold blue, with a rule that fades out."""
+    tw = int(len(title) * 8.7)
+    return (text(18, y + 20, title, 16, T_3, 700)
+            + f'<rect x="{18 + tw + 12}" y="{y + 13}" width="{W - 36 - tw - 12}" height="2" rx="1" fill="url(#rule)"/>'), 34
+
+
+def profile():
+    """The whole profile as ONE long window: a title bar on top, then every section under its heading."""
+    parts, y = [], 47
+    def put(sec, gap=16):
+        nonlocal y
+        svg, top, bottom = sec
+        parts.append(f'<g transform="translate(0 {y - top})">{svg}</g>')
+        y += bottom - top + gap
+    put(hero())
+    gh = github()
+    sections = [(P["now"]["title"], now()), ("Projects", projects())]
+    if gh: sections.append(("GitHub.exe · Atharv5873", gh))
+    sections += [("Skills · what I work with", stack()), ("Awards · certificates · education", awards())]
+    for title, sec in sections:
+        h, hh = heading(y, title); parts.append(h); y += hh
+        put(sec)
+    defs = (f'<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{T_2}"/>'
+            f'<stop offset=".5" stop-color="{T_HI}"/><stop offset="1" stop-color="{FACE}"/></linearGradient>')
+    return window(f'ATHARV.OS · {P["name"]} ({P["alias"]})', W, y + 2, "".join(parts), "w", defs)
 
 
 def taskbar():
@@ -309,10 +343,9 @@ def fetch():
 def main():
     if "--fetch" in sys.argv: fetch()
     ASSETS.mkdir(exist_ok=True)
-    out = {"hero.svg": hero(), "now.svg": now(), "stack.svg": stack(), "awards.svg": awards(), "taskbar.svg": taskbar()}
-    for i, p in enumerate(P["projects"]): out[p["file"] + ".svg"] = project(p, i)
-    gh = github()
-    if gh: out["github.svg"] = gh
+    out = {"profile.svg": profile(), "taskbar.svg": taskbar()}
+    for old in ("hero", "now", "stack", "awards", "github", *(p["file"] for p in P["projects"])):
+        (ASSETS / f"{old}.svg").unlink(missing_ok=True)      # the separate windows this file used to draw
     for name, svg in out.items():
         (ASSETS / name).write_text(svg, encoding="utf-8")
     print("wrote", ", ".join(sorted(out)))

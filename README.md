@@ -1,7 +1,7 @@
-<!-- Atharv Sharma (devarv) · profile README. The pictures are drawn by scripts/build.py from scripts/profile.json. -->
+<!-- Atharv Sharma (devarv) · profile README. The window and taskbar are drawn by scripts/build.py from scripts/profile.json. -->
 
 <p align="center">
-  <a href="https://devarv.dev/"><img src="assets/hero.svg" width="100%" alt="Atharv Sharma, alias devarv. AI DevOps / Backend Engineer in Manali, India. Employed at Bharat Booking, open to conversations."></a>
+  <a href="https://devarv.dev/"><img src="assets/profile.svg" width="100%" alt="Atharv Sharma, alias devarv. AI DevOps / Backend Engineer in Manali, India. Employed at Bharat Booking, open to conversations. One window with: now building at Bharat Booking (BBHCabs, Floor Presence Tracker, Itinerary Builder), projects (Agentic CI/CD Copilot, BBHCabs, Reachable, ATHARV.OS), GitHub contributions, skills, and awards. The same content is in the plain-text version below."></a>
 </p>
 
 <p align="center">
@@ -11,31 +11,11 @@
   <a href="mailto:atharv5873@gmail.com">Email</a> ·
   <a href="https://cal.com/devarv/30min">Book a call</a> ·
   <a href="https://devarv.dev/assets/Resume.pdf">Résumé</a>
-</p>
-
-<p align="center">
-  <img src="assets/now.svg" width="100%" alt="Now building at Bharat Booking: BBHCabs (live), Floor Presence Tracker (live), Itinerary Builder (in progress).">
-</p>
-
-<p align="center">
-  <a href="https://devarv.dev/"><img src="assets/p-copilot.svg" width="49%" alt="Agentic CI/CD Copilot: failing pipeline to a validated fix in about 2 minutes. Demo on request."></a>
-  <a href="https://bbhcabs.com/"><img src="assets/p-bbhcabs.svg" width="49%" alt="BBHCabs: cab-vendor platform, 39 vendors live in month one."></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Atharv5873/reachable"><img src="assets/p-reachable.svg" width="49%" alt="Reachable: security-triage agent, Top 50 at Graph Hacks 2026."></a>
-  <a href="https://devarv.dev/"><img src="assets/p-atharvos.svg" width="49%" alt="ATHARV.OS: my portfolio as a retro desktop in the browser."></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Atharv5873?tab=repositories"><img src="assets/github.svg" width="100%" alt="GitHub contributions in the last year, public repos and followers."></a>
-</p>
-
-<p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Skills: AI and agents, backend, frontend, languages, cloud, DevOps, data, testing and security.">
-</p>
-
-<p align="center">
-  <img src="assets/awards.svg" width="100%" alt="Awards, certificates and education.">
+  <br>
+  Projects: <a href="https://bbhcabs.com/">BBHCabs</a> ·
+  <a href="https://github.com/Atharv5873/reachable">Reachable</a> ·
+  <a href="https://devarv.dev/">ATHARV.OS</a> ·
+  <a href="https://github.com/Atharv5873?tab=repositories">all repositories</a>
 </p>
 
 <p align="center">
