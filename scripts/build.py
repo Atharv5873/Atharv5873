@@ -58,13 +58,15 @@ def lines(x, y, rows, size=15, lh=None, **kw):
     return "".join(text(x, y + i * lh, r, size, **kw) for i, r in enumerate(rows)), len(rows) * lh
 
 
-def mark(x, y, s):
-    """The ATHARV.OS four-pane mark, drawn s px wide."""
-    k = s / 16
-    pts = lambda a: " ".join(f"{x + px * k:.1f},{y + py * k:.1f}" for px, py in a)
-    q = [([(0, 3), (7, 0), (7, 7), (0, 9)], SAND), ([(8, 0), (15, 1), (15, 8), (8, 7)], SUNSET),
-         ([(0, 10), (7, 8), (7, 15), (0, 17)], TEAL), ([(8, 8), (15, 9), (15, 16), (8, 15)], GRANITE)]
-    return "".join(f'<polygon points="{pts(a)}" fill="{c}" stroke="{GRANITE}" stroke-width="{max(.5, k * .5):.1f}"/>' for a, c in q)
+def mark(x, y, s, dark=False):
+    """The ATHARV.OS mark (three-pane peak), drawn s px wide.
+    dark=True is for dark, blue and green surfaces: light teal and sand panes."""
+    left, right = ("#3CC8C0", SAND) if dark else (TEAL, GRANITE)
+    j = 'stroke-width="5" stroke-linejoin="round"'
+    return (f'<g transform="translate({x} {y}) scale({s / 96:.4f})">'
+            f'<path d="M48 13 L66 45 L30 45 Z" fill="{SUNSET}" stroke="{SUNSET}" {j}/>'
+            f'<path d="M26.5 54 L44 54 L40 83 L11 83 Z" fill="{left}" stroke="{left}" {j}/>'
+            f'<path d="M52 54 L69.5 54 L85 83 L56 83 Z" fill="{right}" stroke="{right}" {j}/></g>')
 
 
 def window(title, w, h, body, uid):
@@ -91,7 +93,7 @@ def window(title, w, h, body, uid):
 <rect x="1" y="1" width="{w - 2}" height="34" fill="url(#t{uid})"/>
 <rect x="5" y="35" width="{w - 10}" height="{h - 40}" fill="{FACE}"/>
 </g>
-{mark(12, 9, 17)}
+{mark(10, 7, 22, dark=True)}
 {text(38, 24, title, 15, "#FFFFFF", 700, extra='style="text-shadow:1px 1px 1px #0A246A"')}
 {ctrl}
 {body}
@@ -119,7 +121,7 @@ def tone_of(status):
 def hero():
     h = 318
     b = pane(17, 47, W - 34, 150)
-    b += mark(40, 70, 92)
+    b += mark(32, 64, 108)
     b += text(160, 100, P["name"], 34, GRANITE, 700)
     aw = int(len(P["alias"]) * 9.5 + 22)
     nx = 160 + int(len(P["name"]) * 20.6) + 14
@@ -252,7 +254,7 @@ def taskbar():
 <linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FA84F"/><stop offset=".2" stop-color="{START_1}"/><stop offset="1" stop-color="{START_3}"/></linearGradient></defs>
 <rect width="{W}" height="{h}" rx="6" fill="url(#tb)"/>
 <path d="M0 6 a6 6 0 0 1 6 -6 h92 a20 20 0 0 1 0 {h} h-92 a6 6 0 0 1 -6 -6 z" fill="url(#st)"/>
-{mark(12, 10, 19)}
+{mark(10, 7, 24, dark=True)}
 {text(40, 26, "start", 18, "#FFFFFF", 700, extra='font-style="italic"')}
 <rect x="132" y="6" width="212" height="28" rx="3" fill="#2D6DE2" stroke="#1A45A8"/>
 {text(144, 25, "devarv.dev · open the desktop", 13.5, "#FFFFFF", 600)}
