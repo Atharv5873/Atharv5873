@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 40" width="840" height="40" role="img" aria-label="devarv.dev taskbar">
+<title>Open devarv.dev</title>
+<defs><linearGradient id="tb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5C9CF8"/><stop offset=".1" stop-color="#2A63D8"/><stop offset=".8" stop-color="#2459CC"/><stop offset="1" stop-color="#1A45A8"/></linearGradient>
+<linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FA84F"/><stop offset=".2" stop-color="#2E862E"/><stop offset="1" stop-color="#216821"/></linearGradient></defs>
+<rect width="840" height="40" rx="6" fill="url(#tb)"/>
+<path d="M0 6 a6 6 0 0 1 6 -6 h92 a20 20 0 0 1 0 40 h-92 a6 6 0 0 1 -6 -6 z" fill="url(#st)"/>
+<g transform="translate(10 7) scale(0.2500)"><path d="M48 13 L66 45 L30 45 Z" fill="#D69E2E" stroke="#D69E2E" stroke-width="5" stroke-linejoin="round"/><path d="M26.5 54 L44 54 L40 83 L11 83 Z" fill="#3CC8C0" stroke="#3CC8C0" stroke-width="5" stroke-linejoin="round"/><path d="M52 54 L69.5 54 L85 83 L56 83 Z" fill="#F5EBD8" stroke="#F5EBD8" stroke-width="5" stroke-linejoin="round"/></g>
+<text x="40" y="26" font-family="'Segoe UI', Tahoma, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start" font-style="italic">start</text>
+<rect x="132" y="6" width="212" height="28" rx="3" fill="#2D6DE2" stroke="#1A45A8"/>
+<text x="144" y="25" font-family="'Segoe UI', Tahoma, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF" text-anchor="start" >devarv.dev · open the desktop</text>
+<rect x="590" y="0" width="250" height="40" rx="6" fill="#1575D5"/>
+<text x="826" y="25" font-family="'Segoe UI', Tahoma, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#FFFFFF" text-anchor="end" >Manali, IN · AI DevOps / Backend</text>
+</svg>

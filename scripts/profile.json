@@ -1,0 +1,47 @@
+{
+  "name": "Atharv Sharma",
+  "alias": "devarv",
+  "role": "AI DevOps / Backend Engineer",
+  "location": "Manali, Himachal Pradesh, India",
+  "status": "Employed at Bharat Booking · open to conversations",
+  "tagline": "I take internal products from a vague brief to production: backend, cloud and AI agents.",
+  "site": "devarv.dev",
+  "stats": [
+    ["39", "vendors live in month one", "BBHCabs"],
+    ["83", "sales agents online all day", "Presence Tracker"],
+    ["~2 min", "failing pipeline to a fix", "CI/CD Copilot"],
+    ["Top 50", "Graph Hacks 2026", "Reachable"]
+  ],
+  "now": {
+    "title": "Now building at Bharat Booking",
+    "sub": "Software Development Engineer, Full Stack & Cloud · Nov 2026 to present",
+    "rows": [
+      ["BBHCabs", "LIVE", "Cab-vendor platform: vendor app in Hindi and English, office console, bidding and guest tracking. Built in one month.", "NestJS · Prisma · PostgreSQL · React PWA · Google Cloud"],
+      ["Floor Presence Tracker", "LIVE", "Shows two floor managers which of 83 sales agents are online and which customers are waiting.", "Chrome extension (MV3) · NestJS · socket.io · AWS Lightsail"],
+      ["Itinerary Builder", "IN PROGRESS", "Quote tool for a team writing about 250 custom itineraries a day by hand. Target: 30 minutes down to under 5.", "NestJS · Prisma · PostgreSQL · React"]
+    ]
+  },
+  "projects": [
+    {"file": "p-copilot", "name": "Agentic CI/CD Copilot", "tag": "Your CI fails. The copilot diagnoses it, fixes it and opens the pull request.", "metric": "~2 min", "metric_sub": "red build to validated fix · 1,861 tests", "stack": "LangGraph · Azure OpenAI GPT-4.1 · pgvector · FastAPI", "status": "DEMO ON REQUEST", "link": "https://devarv.dev/"},
+    {"file": "p-bbhcabs", "name": "BBHCabs", "tag": "Cab-vendor platform: rates and bidding in minutes, not phone calls.", "metric": "39 vendors", "metric_sub": "live in month one · state pilot running", "stack": "NestJS · Prisma · PostgreSQL · React PWA · GCP", "status": "LIVE", "link": "https://bbhcabs.com/"},
+    {"file": "p-reachable", "name": "Reachable", "tag": "Security-triage agent that ranks findings by attack path, not by CVSS.", "metric": "6,862 → 14", "metric_sub": "findings that matter · 100% path recall@10", "stack": "LangGraph · FalkorDB · Cypher · MCP · FastAPI", "status": "TOP 50 · GRAPH HACKS 2026", "link": "https://github.com/Atharv5873/reachable"},
+    {"file": "p-atharvos", "name": "ATHARV.OS", "tag": "My portfolio, built as a working retro desktop in the browser.", "metric": "0 build steps", "metric_sub": "React and Babel from a CDN · chat that answers as me", "stack": "React 18 · In-browser Babel · Vercel · Gemini", "status": "LIVE", "link": "https://devarv.dev/"}
+  ],
+  "stack": [
+    ["AI & agents", "LangGraph · multi-agent orchestration · RAG (pgvector) · MCP tools · evals (recall@k, held-out) · Azure OpenAI · LiteLLM"],
+    ["Backend", "NestJS · Prisma · FastAPI · Node.js · REST · JWT / OAuth2 / 2FA · RBAC and multi-tenancy · WebSockets"],
+    ["Frontend", "React · Vite · offline-first PWAs · Chrome extensions (MV3)"],
+    ["Languages", "TypeScript · Python · SQL · Bash · JavaScript · C++"],
+    ["Cloud", "Google Cloud (Compute Engine) · AWS (Lightsail, EC2, IAM) · Cloudflare (Workers, D1, R2) · Azure"],
+    ["DevOps", "GitHub Actions · Docker / Compose · self-hosted runners · Linux and systemd · Nginx / Caddy · Terraform (basics)"],
+    ["Data", "PostgreSQL + pgvector · MongoDB · FalkorDB (graph) · MySQL"],
+    ["Testing & security", "Jest / Vitest · pytest · adversarial tests (IDOR, races) · OWASP Top 10 · VAPT"]
+  ],
+  "awards": [
+    ["2026", "Top 50, Graph Hacks 2026", "Reachable: security triage by attack path"],
+    ["2025", "1st Place, HackathonX National Semi-Finals", "SQLi, XSS, IDOR and auth bypass across 17 government websites"],
+    ["2025", "OCI 2025 Generative AI Professional", "Oracle Cloud Infrastructure certification"],
+    ["2024", "2nd Place, HACKAP 2024", "IoT diesel-theft monitor: ESP32, GPS/GSM, alerts in under 10 seconds"],
+    ["2026", "B.Tech Computer Science & Business Systems, VIT-AP", "GPA 8.5 / 10"]
+  ]
+}

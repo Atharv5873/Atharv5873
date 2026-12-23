@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 236" width="412" height="236" role="img" aria-label="Agentic CI/CD Copilot">
+<title>Agentic CI/CD Copilot</title>
+<defs>
+<linearGradient id="tp0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B9BF8"/><stop offset=".12" stop-color="#1C64E0"/><stop offset=".7" stop-color="#0B58D2"/><stop offset="1" stop-color="#0845B4"/></linearGradient>
+<linearGradient id="bp0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F8FF5"/><stop offset="1" stop-color="#1B52C4"/></linearGradient>
+<linearGradient id="cp0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8785F"/><stop offset="1" stop-color="#B5321A"/></linearGradient>
+<clipPath id="kp0"><rect x="1" y="1" width="410" height="234" rx="8"/></clipPath>
+</defs>
+<rect x="1" y="1" width="410" height="234" rx="8" fill="#0B4FCF"/>
+<g clip-path="url(#kp0)">
+<rect x="1" y="1" width="410" height="34" fill="url(#tp0)"/>
+<rect x="5" y="35" width="402" height="196" fill="#ECE9D8"/>
+</g>
+<g transform="translate(10 7) scale(0.2292)"><path d="M48 13 L66 45 L30 45 Z" fill="#D69E2E" stroke="#D69E2E" stroke-width="5" stroke-linejoin="round"/><path d="M26.5 54 L44 54 L40 83 L11 83 Z" fill="#3CC8C0" stroke="#3CC8C0" stroke-width="5" stroke-linejoin="round"/><path d="M52 54 L69.5 54 L85 83 L56 83 Z" fill="#F5EBD8" stroke="#F5EBD8" stroke-width="5" stroke-linejoin="round"/></g>
+<text x="38" y="24" font-family="'Segoe UI', Tahoma, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start" style="text-shadow:1px 1px 1px #0A246A">Agentic CI/CD Copilot</text>
+<rect x="332" y="7" width="21" height="21" rx="4" fill="url(#bp0)" stroke="#FFFFFF" stroke-opacity=".75"/><rect x="337" y="19" width="8" height="3" fill="#FFF"/><rect x="357" y="7" width="21" height="21" rx="4" fill="url(#bp0)" stroke="#FFFFFF" stroke-opacity=".75"/><rect x="362.5" y="7.5" width="10" height="9" transform="translate(0,5)" fill="none" stroke="#FFF" stroke-width="2"/><rect x="382" y="7" width="21" height="21" rx="4" fill="url(#cp0)" stroke="#FFFFFF" stroke-opacity=".75"/><path d="M388 13 l9 9 M397 13 l-9 9" stroke="#FFF" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="13" y="45" width="386" height="178" fill="#FBFBF7" stroke="#ACA899"/><rect x="24" y="56" width="126" height="20" rx="10" fill="#E1EAFA" stroke="#1F4FA8" stroke-opacity=".45"/><text x="87.0" y="70.5" font-family="'Segoe UI', Tahoma, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1F4FA8" text-anchor="middle" letter-spacing=".4">DEMO ON REQUEST</text><text x="24" y="100" font-family="'Segoe UI', Tahoma, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#1A1A1A" text-anchor="start" >Your CI fails. The copilot diagnoses it,</text><text x="24" y="120" font-family="'Segoe UI', Tahoma, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#1A1A1A" text-anchor="start" >fixes it and opens the pull request.</text><text x="24" y="162" font-family="'Segoe UI', Tahoma, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#2D3748" text-anchor="start" >~2 min</text><text x="24" y="183" font-family="'Segoe UI', Tahoma, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55534B" text-anchor="start" >red build to validated fix · 1,861 tests</text><line x1="24" y1="193" x2="388" y2="193" stroke="#D8D2BD"/><text x="24" y="212" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#1F4FA8" text-anchor="start" >LangGraph · Azure OpenAI GPT-4.1 · pgvector · FastAPI</text>
+</svg>
